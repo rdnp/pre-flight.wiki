@@ -1,6 +1,6 @@
 Welcome to the pre-flight wiki!
 
-The goal of the _pre-flight_ is:
+The goal of _pre-flight_ is:
 
 * Open source reference architecture clearly documenting all interfaces between flight planning tools and external services, such as weather providers
 * Open source tools that can be used to educate people on the functionality of each one of the tools around the flight planning that have been implemented
