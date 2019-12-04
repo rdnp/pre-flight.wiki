@@ -1,4 +1,4 @@
-As a first step towards the architecture of the flight planning tool suite, I created a data flow diagram (DFD) to visualize the flight planning process - independent of the tools:
+The following data flow diagram (DFD) visualizes the flight planning process independent of the tools:
 
 ![Data Flow Diagram](https://rdnpohl.files.wordpress.com/2019/12/flight-planning-process-1.png)
 
