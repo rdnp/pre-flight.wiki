@@ -2,7 +2,9 @@ The following data flow diagram (DFD) visualizes the flight planning process ind
 
 ![Data Flow Diagram](https://rdnpohl.files.wordpress.com/2019/12/flight-planning-process-1.png)
 
-Without the envisioned tool suite, all processes shown in the diagram are conducted manually by the pilot. The pilot uses tools for some of the processes (e.g. sometimes I create the weight and balance check or flight log in Excel or with a dedicated flight planning tool). Let's have a look at some more details of the single processes.
+Without the pre-flight tool suite, all processes shown in the diagram can also be conducted manually by the pilot. In this case, the pilot uses tools for some of the processes (e.g. sometimes I create the weight and balance check or flight log in Excel or with a dedicated flight planning tool). 
+
+The single processes are explaned below.
 
 Process 1. This process decides on the date, the start and end point of the flight, the passengers and load, and the aircraft.
 
