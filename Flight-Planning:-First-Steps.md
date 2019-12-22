@@ -41,3 +41,8 @@ Open the trip selector box to see the trip you have created.
 Note. A trip holds all information that could vary between two flights sharing the same route. This is the information under Trip details and the information in the Flight Route section is right of the point list. So everything starting with VAR, the magnetic variation belongs to a Trip. This is just to remind you that even the magnetic variation needs to be checked before flying a route planned some years back, as it changes, though in a very slow pace.
 
 Now you are ready for starting with route planning, which is described on [its own page](https://github.com/rdnp/pre-flight/wiki/Route-Planning:-First-Steps).
+
+## Related Information:
+
+1. [Pre-Flight Flight List](https://github.com/rdnp/pre-flight/wiki/Flight-List:-Overview) 
+1. [Pre-Flight Flight Editor](https://github.com/rdnp/pre-flight/wiki/Flight-Editor:-Overview)
