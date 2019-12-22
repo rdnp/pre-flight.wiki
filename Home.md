@@ -13,5 +13,6 @@ Step-by-step "getting started" guides:
 
 More comprehensive descriptions of Pre-Flight:
 
-1. [Pre-Flight Flight List]() 
-1. [Pre-Flight Flight Editor]()
+1. [Pre-Flight Flight List](https://github.com/rdnp/pre-flight/wiki/Flight-List:-Overview) 
+1. [Pre-Flight Flight Editor](https://github.com/rdnp/pre-flight/wiki/Flight-Editor:-Overview)
+1. [Pre-Flight Flight Editor: Route Planning](https://github.com/rdnp/pre-flight/wiki/Route-Planning:-Overview)
