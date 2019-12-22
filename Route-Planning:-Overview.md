@@ -1,4 +1,4 @@
-The route planning consists of three main sections from left to right:
+The route planning within the [Flight Editor](https://github.com/rdnp/pre-flight/wiki/Flight-Editor:-Overview) consists of three main sections from left to right:
 
 ![Screenshot](https://github.com/rdnp/pre-flight/blob/master/userdoc-images/overview-route-editor.png)
 
