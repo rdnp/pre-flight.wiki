@@ -1,0 +1,11 @@
+The flight editor consists of four sections, as shown below:
+
+![Screenshot](https://github.com/rdnp/pre-flight/blob/master/userdoc-images/overview-flight-editor.png)
+
+At the top under "Flight Details", you can enter general information for the flight, its origin, destination, and alternate airport.
+
+In the second section "Trip Details", you find the trip selector. It can be used to create a new trip or to select a trip for editing. Once you save, the trip selector is always reset and some of the information in the editor will disappear. Before continuing to edit after saving, you need to select the trip from the trip editor. Right of the trip selector there is a delete button (shown only if a trip is selected). Once you click it, the selected trip is marked for deletion. After this, the trip will vanish from the list once you save the flight. Below the trip selector you can enter some details for the trip you are currently editing. The information changes based on which trip you select in the trip selector.
+
+The third section "Flight Route" contains route related information. From the flight editor's perspective it's important to know that route information can be related to the flight or to one of its trips. The information in the red box on the left is global to a flight and valid for all trips (with the exception of timed legs, which are part of one trip only). The information on the right in the purple box is related to one particular trip. This information changes based on which trip you select in the trip selector. Route planning is explaned [on a separate page]().
+
+The fourth section "Save Flight" can be used to save the flight under its current or a new name. Please note that changing the name and then saving the flight will not rename the flight, it will create a copy with the new name. So it's a combined "Save / Save As" button, doing either one based on whether you change the name or not. If you need to rename a flight, simply delete the flight with the old name after saving the flight under a new name. Deletion can be done from the flight list on Pre-Flight's landing page.
