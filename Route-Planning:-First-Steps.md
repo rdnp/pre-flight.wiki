@@ -87,3 +87,8 @@ Congratulations. You have just completed your first flight route.
 ![Screenshot](https://github.com/rdnp/pre-flight/blob/master/userdoc-images/first-flight-done.png)
 
 Please do not forget saving the flight.
+
+## Related Information:
+
+1. [Pre-Flight Flight Editor](https://github.com/rdnp/pre-flight/wiki/Flight-Editor:-Overview)
+1. [Pre-Flight Flight Editor: Route Planning](https://github.com/rdnp/pre-flight/wiki/Route-Planning:-Overview)
