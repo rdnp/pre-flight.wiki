@@ -42,7 +42,7 @@ Note. A trip holds all information that could vary between two flights sharing t
 
 Now you are ready for starting with route planning, which is described on [its own page](https://github.com/rdnp/pre-flight/wiki/Route-Planning:-First-Steps).
 
-## Related Information:
+## Related Overview Pages
 
 1. [Pre-Flight Flight List](https://github.com/rdnp/pre-flight/wiki/Flight-List:-Overview) 
 1. [Pre-Flight Flight Editor](https://github.com/rdnp/pre-flight/wiki/Flight-Editor:-Overview)
