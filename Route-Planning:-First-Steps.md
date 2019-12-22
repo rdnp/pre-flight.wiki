@@ -1,4 +1,4 @@
-This guide introduces you to the route planning process using the flight from the flight planning introduction. Please first read the [flight planning introduction](https://github.com/rdnp/pre-flight/wiki/First-Steps-with-Flight-Planning), if you haven't done so, yet.
+This guide introduces you to the route planning process using the flight from the flight planning introduction. Please first read the [flight planning introduction](https://github.com/rdnp/pre-flight/wiki/Flight-Planning:-First-Steps), if you haven't done so, yet.
 
 # First Route
 
